@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on:<br>- Job Market Analytics using Web Scraping and Data Analysis<br>- Building Python-based automation projects<br><br>🌱 I’m currently learning:<br>- Machine Learning<br>- Django<br>- Data Structures and Algorithms<br><br>👯 I’m looking to collaborate on:<br>- Python Projects<br>- Open Source Projects<br><br>🤝 I’m looking for help with:<br>- Machine Learning Projects<br>- Backend Development<br><br>💬 Ask me about:<br>- Python<br>- BeautifulSoup<br>- Pandas, Numpy<br>- Web Scraping<br><br>⚡ Fun fact:<br>- I enjoy extracting useful insights from data through automation and analysis.
+🔭 I’m currently working on:<br>- Job Market Analytics using Web Scraping and Data Analysis<br>- Building Python-based automation projects<br><br>🌱 I’m currently learning:<br>- Machine Learning<br>- GenAI<br>- Data Structures and Algorithms<br><br>👯 I’m looking to collaborate on:<br>- Python Projects<br>- Open Source Projects<br><br>🤝 I’m looking for help with:<br>- Machine Learning Projects<br>- Backend Development<br><br>💬 Ask me about:<br>- Python<br>- BeautifulSoup<br>- Pandas, Numpy<br>- Web Scraping<br><br>⚡ Fun fact:<br>- I enjoy extracting useful insights from data through automation and analysis.
 
 
 ## 🌐 Socials:
